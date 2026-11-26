@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Render / output directories
+/output/
+out/
+dist/
+*.tmp
+
+# Editors / OS
+.DS_Store
